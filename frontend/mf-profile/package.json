@@ -1,5 +1,6 @@
 {
   "name": "mf-profile",
+  "private": true,
   "scripts": {
     "start": "npx serve . -l 9003"
   }

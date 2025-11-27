@@ -1,5 +1,6 @@
 {
   "name": "container",
+  "private": true,
   "scripts": {
     "start": "npx serve . -l 9000"
   }

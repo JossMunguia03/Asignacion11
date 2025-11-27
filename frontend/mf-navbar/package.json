@@ -1,5 +1,6 @@
 {
   "name": "mf-navbar",
+  "private": true,
   "scripts": {
     "start": "npx serve . -l 9001"
   }

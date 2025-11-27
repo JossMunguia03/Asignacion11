@@ -1,17 +1,38 @@
-const nav = document.getElementById('navbar')
+class MFNavbar extends HTMLElement {
+  connectedCallback() {
+    this.innerHTML = `
+      <style>
+        nav a {
+          display: block;
+          padding: 14px;
+          margin-bottom: 10px;
+          border-radius: 8px;
+          color: white;
+          text-decoration: none;
+          font-weight: 500;
+        }
 
-nav.innerHTML = `
-  <nav style="background:#1976d2;padding:10px">
-    <a href="/" style="color:white;margin-right:15px">Home</a>
-    <a href="/catalog" style="color:white;margin-right:15px">Catálogo</a>
-    <a href="/profile" style="color:white">Perfil</a>
-  </nav>
-`
+        nav a:hover {
+          background-color: #2954c7;
+        }
+      </style>
 
-document.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', e => {
-    e.preventDefault()
-    history.pushState({}, '', link.getAttribute('href'))
-    window.dispatchEvent(new PopStateEvent('popstate'))
-  })
-})
+      <h2>Asignación 11</h2>
+
+      <nav>
+        <a href="/" data-link="/">🏠 Home</a>
+        <a href="/catalog" data-link="/catalog">📦 Catálogo</a>
+        <a href="/profile" data-link="/profile">👤 Perfil</a>
+      </nav>
+    `;
+
+    this.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", e => {
+        e.preventDefault();
+        window.navigate(link.dataset.link);
+      });
+    });
+  }
+}
+
+customElements.define("mf-navbar", MFNavbar);

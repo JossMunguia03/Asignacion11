@@ -1,16 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Micro Frontends</title>
-
-  <script src="https://unpkg.com/systemjs/dist/system.min.js"></script>
-</head>
 <body>
+  <div class="app">
+    <aside class="sidebar">
+      <mf-navbar></mf-navbar>
+    </aside>
 
-  <div id="navbar"></div>
-  <div id="content"></div>
+    <main class="content" id="content"></main>
+  </div>
+
+  <script src="http://localhost:9001/navbar.js"></script>
+  <script src="http://localhost:9002/home.js"></script>
+  <script src="http://localhost:9003/profile.js"></script>
+  <script src="http://localhost:9004/catalog.js"></script>
 
   <script src="root-config.js"></script>
 </body>
-</html>
