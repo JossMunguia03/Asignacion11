@@ -1,0 +1,6 @@
+ {
+  "name": "mf-home",
+  "scripts": {
+    "start": "npx serve . -l 9002"
+  }
+}
