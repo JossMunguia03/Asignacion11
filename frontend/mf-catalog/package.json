@@ -1,0 +1,6 @@
+{
+  "name": "mf-catalog",
+  "scripts": {
+    "start": "npx serve . -l 9004"
+  }
+}
