@@ -17,7 +17,7 @@ class MFNavbar extends HTMLElement {
         }
       </style>
 
-      <h2>Asignación 11</h2>
+      <h2>Ventas WEB Express </h2>
 
       <nav>
         <a href="/" data-link="/">🏠 Home</a>
