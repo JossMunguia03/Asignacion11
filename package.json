@@ -1,0 +1,21 @@
+{
+  "name": "asignacion11",
+  "version": "1.0.0",
+  "description": "API RESTful desarrollada con **Node.js**, **Express** y **MySQL**, que permite gestionar frases, categorías y usuarios dentro de la aplicación **GratiDay**, enfocada en compartir pensamientos positivos y reflexiones diarias.  \r Incluye autenticación mediante **JWT (JSON Web Token)** y manejo de errores personalizado.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JossMunguia03/Asignacion11.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JossMunguia03/Asignacion11/issues"
+  },
+  "homepage": "https://github.com/JossMunguia03/Asignacion11#readme"
+}
