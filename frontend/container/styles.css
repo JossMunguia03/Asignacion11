@@ -1,0 +1,29 @@
+/* RESET BÁSICO */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* BODY GLOBAL */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #000000;      /* ✅ Fondo negro */
+  color: #f9fafb;                 /* ✅ Texto claro */
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+mf-navbar {
+  width: 240px;
+  background-color: #1e3a8a;      /* Azul sidebar */
+  padding: 20px;
+}
+
+/* CONTENIDO */
+#content {
+  flex: 1;
+  padding: 30px;
+  background-color: #000000;
+}

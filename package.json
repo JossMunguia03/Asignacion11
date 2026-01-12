@@ -1,34 +1,21 @@
 {
-  "name": "gratiday-rest-api",
+  "name": "asignacion11",
   "version": "1.0.0",
-  "description": "API REST con JWT para la plataforma GratiDay - Gestión de frases de gratitud, categorías y usuarios",
-  "main": "app.js",
+  "description": "API RESTful desarrollada con **Node.js**, **Express** y **MySQL**, que permite gestionar frases, categorías y usuarios dentro de la aplicación **GratiDay**, enfocada en compartir pensamientos positivos y reflexiones diarias.  \r Incluye autenticación mediante **JWT (JSON Web Token)** y manejo de errores personalizado.",
+  "main": "index.js",
   "scripts": {
-    "start": "node app.js",
-    "dev": "nodemon app.js",
-    "seed": "node seed.js",
-    "test-connection": "node test-connection.js",
-    "fix-passwords": "node fix-passwords.js"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [
-    "gratitud",
-    "motivacion",
-    "frases",
-    "api",
-    "rest",
-    "jwt",
-    "express"
-  ],
-  "author": "José Manuel Leyva Munguía",
-  "license": "MIT",
-  "dependencies": {
-    "express": "^4.18.2",
-    "jsonwebtoken": "^9.0.2",
-    "dotenv": "^16.3.1",
-    "mysql2": "^3.6.5"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JossMunguia03/Asignacion11.git"
   },
-  "devDependencies": {
-    "nodemon": "^3.0.2"
-  }
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JossMunguia03/Asignacion11/issues"
+  },
+  "homepage": "https://github.com/JossMunguia03/Asignacion11#readme"
 }
-
